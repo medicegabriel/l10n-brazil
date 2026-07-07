@@ -4,7 +4,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 16.0\n"
+"Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -77,6 +77,11 @@ msgstr ""
 #. module: l10n_br_contract
 #: model_terms:ir.ui.view,arch_db:l10n_br_contract.contract_line_form_view
 msgid "Amounts"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__automatic_price
+msgid "Auto-price?"
 msgstr ""
 
 #. module: l10n_br_contract
@@ -343,8 +348,22 @@ msgid "CST PIS ST"
 msgstr ""
 
 #. module: l10n_br_contract
+#: model:ir.model.fields,help:l10n_br_contract.field_contract_line__line_recurrence
+msgid ""
+"Check this if you want to control recurrence at the line level instead of "
+"for the whole contract."
+msgstr ""
+
+#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__city_taxation_code_id
 msgid "City Taxation Code"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,help:l10n_br_contract.field_contract_line__city_taxation_code_id
+msgid ""
+"City Taxation Code for Municipal NFS-e or ISS Municipal Taxation Code for "
+"National NFS-e."
 msgstr ""
 
 #. module: l10n_br_contract
@@ -367,11 +386,6 @@ msgstr ""
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__partner_company_type
 msgid "Company Type"
-msgstr ""
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__ind_final
-msgid "Consumidor final"
 msgstr ""
 
 #. module: l10n_br_contract
@@ -460,18 +474,8 @@ msgid "Document Key Random Code"
 msgstr ""
 
 #. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__document_number
-msgid "Document Number"
-msgstr ""
-
-#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__document_serie_id
 msgid "Document Serie"
-msgstr ""
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__document_type_id
-msgid "Document Type"
 msgstr ""
 
 #. module: l10n_br_contract
@@ -541,6 +545,16 @@ msgstr ""
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__fiscal_amount_untaxed
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__fiscal_amount_untaxed
 msgid "Fiscal Amount Untaxed"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__document_number
+msgid "Fiscal Document Number"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__document_type_id
+msgid "Fiscal Document Type"
 msgstr ""
 
 #. module: l10n_br_contract
@@ -1013,6 +1027,11 @@ msgid "IRPJ Value"
 msgstr ""
 
 #. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__national_taxation_code_id
+msgid "ISS National Taxation Code"
+msgstr ""
+
+#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__issqn_percent
 msgid "ISSQN %"
 msgstr ""
@@ -1105,6 +1124,13 @@ msgid "Identifies the operation destination."
 msgstr ""
 
 #. module: l10n_br_contract
+#: model:ir.model.fields,help:l10n_br_contract.field_contract_line__automatic_price
+msgid ""
+"If checked, the price will be taken from the pricelist. Otherwise, it must "
+"be set manually."
+msgstr ""
+
+#. module: l10n_br_contract
 #: model:ir.model.fields,help:l10n_br_contract.field_contract_line__allow_csll_irpj
 msgid "Indicates potential 'CSLL' and 'IRPJ' tax charges."
 msgstr ""
@@ -1116,21 +1142,6 @@ msgid ""
 "government-related entity. It encompasses a range of entities such as "
 "municipal governments, state-owned enterprises (where the government is the "
 "largest shareholder), and other government-controlled organizations."
-msgstr ""
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__insurance_endorsement
-msgid "Insurance Endorsement"
-msgstr ""
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__insurance_policy
-msgid "Insurance Policy"
-msgstr ""
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__partner_insurance_id
-msgid "Insurance Provider"
 msgstr ""
 
 #. module: l10n_br_contract
@@ -1170,13 +1181,6 @@ msgid "Manual Fiscal Additional Data"
 msgstr ""
 
 #. module: l10n_br_contract
-#: model:ir.model.fields,help:l10n_br_contract.field_contract_line__line_recurrence
-msgid ""
-"Mark this check if you want to control recurrrence at line level instead of "
-"all together for the whole contract."
-msgstr ""
-
-#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__nbm_id
 msgid "NBM"
 msgstr ""
@@ -1199,6 +1203,11 @@ msgstr ""
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__simple_without_icms_value
 msgid "National Simple Taxes without ICMS"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,help:l10n_br_contract.field_contract_line__national_taxation_code_id
+msgid "National Taxation Code for the ISS tax (National NFS-e)"
 msgstr ""
 
 #. module: l10n_br_contract
@@ -1392,18 +1401,8 @@ msgid "Recalculate taxes before invoicing"
 msgstr ""
 
 #. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__partner_receivering_id
-msgid "Receiver Address"
-msgstr ""
-
-#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__line_recurrence
 msgid "Recurrence at line level?"
-msgstr ""
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__partner_sendering_id
-msgid "Sender Address"
 msgstr ""
 
 #. module: l10n_br_contract
@@ -1414,11 +1413,6 @@ msgstr ""
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__service_type_id
 msgid "Service Type LC 166"
-msgstr ""
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__partner_shippering_id
-msgid "Shipper Address"
 msgstr ""
 
 #. module: l10n_br_contract
@@ -1584,54 +1578,17 @@ msgid "Taxes"
 msgstr ""
 
 #. module: l10n_br_contract
+#: model:ir.model.fields,help:l10n_br_contract.field_contract_contract__cnpj_cpf
+msgid ""
+"The Tax Identification Number. Values here will be validated based on the "
+"country format. You can use '/' to indicate that the partner is not subject "
+"to tax."
+msgstr ""
+
+#. module: l10n_br_contract
 #. odoo-python
 #: code:addons/l10n_br_contract/models/contract_contract.py:0
-#, python-format
 msgid "The contract has no fiscal operation defined!"
-msgstr ""
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,help:l10n_br_contract.field_contract_contract__insurance_endorsement
-msgid ""
-"The endorsement number associated with the insurance policy, indicating any "
-"modifications or adjustments to the coverage. This field is primarily used "
-"when issuing the CT-e."
-msgstr ""
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,help:l10n_br_contract.field_contract_contract__insurance_policy
-msgid ""
-"The insurance policy number covering the transported goods. This field is "
-"primarily used when issuing the CT-e."
-msgstr ""
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,help:l10n_br_contract.field_contract_contract__partner_receivering_id
-msgid ""
-"The intermediary partner who receives the goods before they reach the final "
-"recipient, often involved in verification, temporary storage, or further "
-"distribution. This field is primarily used when issuing the CT-e."
-msgstr ""
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,help:l10n_br_contract.field_contract_contract__partner_insurance_id
-msgid ""
-"The partner providing insurance coverage for the transported goods. This "
-"field is primarily used when issuing the CT-e."
-msgstr ""
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,help:l10n_br_contract.field_contract_contract__partner_shippering_id
-msgid ""
-"The partner responsible for delivering the cargo to the carrier, if not done"
-" directly by the sender. This field is primarily used when issuing the CT-e."
-msgstr ""
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,help:l10n_br_contract.field_contract_contract__partner_sendering_id
-msgid ""
-"The partner responsible for sending the goods, typically the issuer of the "
-"document. This field is primarily used when issuing the CT-e."
 msgstr ""
 
 #. module: l10n_br_contract

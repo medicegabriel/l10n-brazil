@@ -6,7 +6,6 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2024-12-21 15:52+0000\n"
 "Last-Translator: Marcel Savegnago <marcel.savegnago@gmail.com>\n"
 "Language-Team: none\n"
 "Language: pt_BR\n"
@@ -15,11 +14,6 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 5.6.2\n"
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__additional_data
-msgid "Additional Data"
-msgstr "Dados Adicionais"
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,help:l10n_br_contract.field_contract_line__manual_additional_data
@@ -63,12 +57,6 @@ msgid "Amount Gross"
 msgstr "Total Bruto"
 
 #. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__amount_tax
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__amount_tax
-msgid "Amount Tax"
-msgstr "Total de Imposto"
-
-#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__amount_tax_included
 msgid "Amount Tax Included"
 msgstr "Total Impostos Inclusos"
@@ -84,18 +72,6 @@ msgid "Amount Taxed"
 msgstr "Total Tributado"
 
 #. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__amount_total
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__amount_total
-msgid "Amount Total"
-msgstr "Valor Total"
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__amount_untaxed
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__amount_untaxed
-msgid "Amount Untaxed"
-msgstr "Total sem Impostos"
-
-#. module: l10n_br_contract
 #: model:ir.model.fields,help:l10n_br_contract.field_contract_contract__amount_price_gross
 msgid "Amount without discount."
 msgstr "Total sem desconto."
@@ -106,9 +82,46 @@ msgid "Amounts"
 msgstr "Totais"
 
 #. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__automatic_price
+msgid "Auto-price?"
+msgstr ""
+
+#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__ind_pres
 msgid "Buyer Presence"
 msgstr "Presença do Comprador"
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__cbs_percent
+msgid "CBS %"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__cbs_reduction
+msgid "CBS % Reduction"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__amount_cbs_base
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__cbs_base
+msgid "CBS Base"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__cbs_base_type
+msgid "CBS Base Type"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__cbs_cst_code
+msgid "CBS CST Code"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__amount_cbs_value
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__cbs_value
+msgid "CBS Value"
+msgstr ""
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__cest_id
@@ -297,6 +310,11 @@ msgid "CSLL Value"
 msgstr "Valor CSLL"
 
 #. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__cbs_cst_id
+msgid "CST CBS"
+msgstr ""
+
+#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__cofins_cst_id
 msgid "CST COFINS"
 msgstr "CST COFINS"
@@ -305,6 +323,11 @@ msgstr "CST COFINS"
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__cofinsst_cst_id
 msgid "CST COFINS ST"
 msgstr "CST COFINS ST"
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__ibs_cst_id
+msgid "CST IBS"
+msgstr ""
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__icms_cst_id
@@ -327,9 +350,23 @@ msgid "CST PIS ST"
 msgstr "CST PIS ST"
 
 #. module: l10n_br_contract
+#: model:ir.model.fields,help:l10n_br_contract.field_contract_line__line_recurrence
+msgid ""
+"Check this if you want to control recurrence at the line level instead of "
+"for the whole contract."
+msgstr ""
+
+#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__city_taxation_code_id
 msgid "City Taxation Code"
 msgstr "Código de Tributação da Cidade"
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,help:l10n_br_contract.field_contract_line__city_taxation_code_id
+msgid ""
+"City Taxation Code for Municipal NFS-e or ISS Municipal Taxation Code for "
+"National NFS-e."
+msgstr ""
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__comment_ids
@@ -371,15 +408,15 @@ msgid "Country"
 msgstr "País"
 
 #. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__cst_code_prefix_like
+msgid "Cst Code Prefix Like"
+msgstr ""
+
+#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__currency_id
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__currency_id
 msgid "Currency"
 msgstr "Moeda"
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__customer_additional_data
-msgid "Customer Additional Data"
-msgstr "Dados Adicionais do Cliente"
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,help:l10n_br_contract.field_contract_contract__manual_customer_additional_data
@@ -431,13 +468,6 @@ msgid "Discount Value"
 msgstr "Valor do Desconto"
 
 #. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__display_name
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__display_name
-#: model:ir.model.fields,field_description:l10n_br_contract.field_res_company__display_name
-msgid "Display Name"
-msgstr "Nome Exibido"
-
-#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__key_check_digit
 msgid "Document Key Check Digit"
 msgstr "Dígito de Verificação da Chave do Documento"
@@ -448,19 +478,14 @@ msgid "Document Key Random Code"
 msgstr "Código Aleatório da Chave do Documento"
 
 #. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__document_number
-msgid "Document Number"
-msgstr "Número do Documento"
-
-#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__document_serie_id
 msgid "Document Serie"
 msgstr "Série do Documento"
 
 #. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__document_type_id
-msgid "Document Type"
-msgstr "Tipo de Documento"
+#: model_terms:ir.ui.view,arch_db:l10n_br_contract.contract_contract_form_view
+msgid "Edit in Form"
+msgstr ""
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__estimate_tax
@@ -489,7 +514,6 @@ msgstr "Base para FCP WH"
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__ind_final
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__ind_final
 msgid "Final Consumption Operation"
 msgstr "Operação de Consumo Final"
 
@@ -505,24 +529,42 @@ msgid "Financial Gross Amount"
 msgstr "Valor Financeiro Bruto"
 
 #. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__fiscal_additional_data
-msgid "Fiscal Additional Data"
-msgstr "Dados Adicionais Fiscais"
-
-#. module: l10n_br_contract
 #: model:ir.model.fields,help:l10n_br_contract.field_contract_contract__manual_fiscal_additional_data
 msgid "Fiscal Additional data manually entered by user"
 msgstr "Dados adicionais fiscais inseridos manualmente pelo usuário"
 
 #. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__fiscal_amount_tax
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__fiscal_amount_tax
+msgid "Fiscal Amount Tax"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__fiscal_amount_total
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__fiscal_amount_total
+msgid "Fiscal Amount Total"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__fiscal_amount_untaxed
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__fiscal_amount_untaxed
+msgid "Fiscal Amount Untaxed"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__document_number
+msgid "Fiscal Document Number"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__document_type_id
+msgid "Fiscal Document Type"
+msgstr ""
+
+#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__fiscal_operation_id
 msgid "Fiscal Operation"
 msgstr "Operação Fiscal"
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__fiscal_operation_type
-msgid "Fiscal Operation Type"
-msgstr "Tipo de Operação Fiscal"
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__fiscal_price
@@ -551,7 +593,6 @@ msgstr "Impostos Fiscais"
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__fiscal_type
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__operation_fiscal_type
 msgid "Fiscal Type"
 msgstr "Tipo Fiscal"
 
@@ -570,6 +611,43 @@ msgstr "Valor do Frete"
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__price_gross
 msgid "Gross Product/Service Amount"
 msgstr "Valor Bruto do Produto/Serviço"
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,help:l10n_br_contract.field_contract_line__cst_code_prefix_like
+msgid "Helper field to filter taxes by CST code prefix (3 chars) using LIKE."
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__ibs_percent
+msgid "IBS %"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__ibs_reduction
+msgid "IBS % Reduction"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__amount_ibs_base
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__ibs_base
+msgid "IBS Base"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__ibs_base_type
+msgid "IBS Base Type"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__ibs_cst_code
+msgid "IBS CST Code"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__amount_ibs_value
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__ibs_value
+msgid "IBS Value"
+msgstr ""
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__icms_percent
@@ -790,13 +868,6 @@ msgid "ICMSSN Credit Value"
 msgstr "Valor do Crédito de ICMSSN"
 
 #. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__id
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__id
-#: model:ir.model.fields,field_description:l10n_br_contract.field_res_company__id
-msgid "ID"
-msgstr "ID"
-
-#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__ii_percent
 msgid "II %"
 msgstr "% II"
@@ -960,6 +1031,11 @@ msgid "IRPJ Value"
 msgstr "Valor do IRPJ"
 
 #. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__national_taxation_code_id
+msgid "ISS National Taxation Code"
+msgstr ""
+
+#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__issqn_percent
 msgid "ISSQN %"
 msgstr "% ISSQN"
@@ -1052,6 +1128,13 @@ msgid "Identifies the operation destination."
 msgstr "Identifica o destino da operação."
 
 #. module: l10n_br_contract
+#: model:ir.model.fields,help:l10n_br_contract.field_contract_line__automatic_price
+msgid ""
+"If checked, the price will be taken from the pricelist. Otherwise, it must "
+"be set manually."
+msgstr ""
+
+#. module: l10n_br_contract
 #: model:ir.model.fields,help:l10n_br_contract.field_contract_line__allow_csll_irpj
 msgid "Indicates potential 'CSLL' and 'IRPJ' tax charges."
 msgstr "Indica potencial cobrança de imposto 'CSLL' e 'IRPJ' ."
@@ -1070,37 +1153,20 @@ msgstr ""
 "organizações controladas pelo governo."
 
 #. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__insurance_endorsement
-msgid "Insurance Endorsement"
-msgstr "Averbação do Seguro"
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__insurance_policy
-msgid "Insurance Policy"
-msgstr "Apólice de Seguro"
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__partner_insurance_id
-msgid "Insurance Provider"
-msgstr "Provedor do Seguro"
-
-#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__amount_insurance_value
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__insurance_value
 msgid "Insurance Value"
 msgstr "Valor do Seguro"
 
 #. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__issuer
+msgid "Issuer"
+msgstr ""
+
+#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__document_key
 msgid "Key"
 msgstr "Chave"
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract____last_update
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line____last_update
-#: model:ir.model.fields,field_description:l10n_br_contract.field_res_company____last_update
-msgid "Last Modified on"
-msgstr "Última Modificação em"
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__legal_name
@@ -1121,15 +1187,6 @@ msgstr "Dado Adicional do Cliente Manual"
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__manual_fiscal_additional_data
 msgid "Manual Fiscal Additional Data"
 msgstr "Dado Adicional Fiscal Manual"
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,help:l10n_br_contract.field_contract_line__line_recurrence
-msgid ""
-"Mark this check if you want to control recurrrence at line level instead of "
-"all together for the whole contract."
-msgstr ""
-"Marque esta verificação se desejar controlar a recorrência no nível da linha "
-"em vez de todos juntos para todo o contrato."
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__nbm_id
@@ -1157,9 +1214,24 @@ msgid "National Simple Taxes without ICMS"
 msgstr "Impostos do Simples Nacional sem ICMS"
 
 #. module: l10n_br_contract
+#: model:ir.model.fields,help:l10n_br_contract.field_contract_line__national_taxation_code_id
+msgid "National Taxation Code for the ISS tax (National NFS-e)"
+msgstr ""
+
+#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__fiscal_operation_id
 msgid "Operation"
 msgstr "Operação"
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__operation_fiscal_type
+msgid "Operation Fiscal Type"
+msgstr ""
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__operation_indicator_id
+msgid "Operation Indicator"
+msgstr ""
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__fiscal_operation_line_id
@@ -1170,6 +1242,11 @@ msgstr "Linha de Operação"
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__operation_name
 msgid "Operation Name"
 msgstr "Nome da Operação"
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__fiscal_operation_type
+msgid "Operation Type"
+msgstr ""
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__amount_other_value
@@ -1332,19 +1409,9 @@ msgid "Recalculate taxes before invoicing"
 msgstr "Recalcular impostos antes do faturamento"
 
 #. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__partner_receivering_id
-msgid "Receiver Address"
-msgstr "Endereço do Recebedor"
-
-#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__line_recurrence
 msgid "Recurrence at line level?"
 msgstr "Recorrência no nível da linha?"
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__partner_sendering_id
-msgid "Sender Address"
-msgstr "Endereço do Remetente"
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__document_serie
@@ -1355,11 +1422,6 @@ msgstr "Número de Série"
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__service_type_id
 msgid "Service Type LC 166"
 msgstr "Tipo de Serviço LC 166"
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__partner_shippering_id
-msgid "Shipper Address"
-msgstr "Endereço do Expedidor"
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__icmssn_range_id
@@ -1380,6 +1442,11 @@ msgstr "Benefício Fiscal"
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__icms_tax_benefit_code
 msgid "Tax Benefit Code"
 msgstr "Código do Benefício Fiscal"
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__cbs_tax_id
+msgid "Tax CBS"
+msgstr ""
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__cofins_tax_id
@@ -1407,9 +1474,19 @@ msgid "Tax CSLL RET"
 msgstr "Imposto CSLL RET"
 
 #. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__tax_classification_id
+msgid "Tax Classification"
+msgstr ""
+
+#. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__tax_framework
 msgid "Tax Framework"
 msgstr "Estrutura Tributária"
+
+#. module: l10n_br_contract
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__ibs_tax_id
+msgid "Tax IBS"
+msgstr ""
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__icms_tax_id
@@ -1503,69 +1580,24 @@ msgid "Tax Withholding"
 msgstr "Imposto Retido"
 
 #. module: l10n_br_contract
+#: model_terms:ir.ui.view,arch_db:l10n_br_contract.contract_contract_form_view
 #: model_terms:ir.ui.view,arch_db:l10n_br_contract.contract_line_form_view
 msgid "Taxes"
 msgstr "Impostos"
 
 #. module: l10n_br_contract
-#: model:ir.model.fields,help:l10n_br_contract.field_contract_contract__insurance_endorsement
+#: model:ir.model.fields,help:l10n_br_contract.field_contract_contract__cnpj_cpf
 msgid ""
-"The endorsement number associated with the insurance policy, indicating any "
-"modifications or adjustments to the coverage. This field is primarily used "
-"when issuing the CT-e."
+"The Tax Identification Number. Values here will be validated based on the "
+"country format. You can use '/' to indicate that the partner is not subject "
+"to tax."
 msgstr ""
-"O número da averbação associado à apólice de seguro, indicando quaisquer "
-"modificações ou ajustes na cobertura. Este campo é usado principalmente ao "
-"emitir o CT-e."
 
 #. module: l10n_br_contract
-#: model:ir.model.fields,help:l10n_br_contract.field_contract_contract__insurance_policy
-msgid ""
-"The insurance policy number covering the transported goods. This field is "
-"primarily used when issuing the CT-e."
+#. odoo-python
+#: code:addons/l10n_br_contract/models/contract_contract.py:0
+msgid "The contract has no fiscal operation defined!"
 msgstr ""
-"O número da apólice de seguro que cobre as mercadorias transportadas. Este "
-"campo é usado principalmente ao emitir o CT-e."
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,help:l10n_br_contract.field_contract_contract__partner_receivering_id
-msgid ""
-"The intermediary partner who receives the goods before they reach the final "
-"recipient, often involved in verification, temporary storage, or further "
-"distribution. This field is primarily used when issuing the CT-e."
-msgstr ""
-"O parceiro intermediário que recebe as mercadorias antes que elas cheguem ao "
-"destinatário final, frequentemente envolvido em verificação, armazenamento "
-"temporário ou distribuição posterior. Este campo é usado principalmente ao "
-"emitir o CT-e."
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,help:l10n_br_contract.field_contract_contract__partner_insurance_id
-msgid ""
-"The partner providing insurance coverage for the transported goods. This "
-"field is primarily used when issuing the CT-e."
-msgstr ""
-"O parceiro que fornece cobertura de seguro para as mercadorias "
-"transportadas. Este campo é usado principalmente ao emitir o CT-e."
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,help:l10n_br_contract.field_contract_contract__partner_shippering_id
-msgid ""
-"The partner responsible for delivering the cargo to the carrier, if not done "
-"directly by the sender. This field is primarily used when issuing the CT-e."
-msgstr ""
-"O parceiro responsável pela entrega da carga ao transportador, caso não seja "
-"feita diretamente pelo remetente. Este campo é usado principalmente na "
-"emissão do CT-e."
-
-#. module: l10n_br_contract
-#: model:ir.model.fields,help:l10n_br_contract.field_contract_contract__partner_sendering_id
-msgid ""
-"The partner responsible for sending the goods, typically the issuer of the "
-"document. This field is primarily used when issuing the CT-e."
-msgstr ""
-"O parceiro responsável pelo envio das mercadorias, normalmente o emissor do "
-"documento. Este campo é usado principalmente ao emitir o CT-e."
 
 #. module: l10n_br_contract
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__total_weight
@@ -1587,7 +1619,7 @@ msgstr ""
 "quaisquer descontos."
 
 #. module: l10n_br_contract
-#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__fiscal_operation_type
+#: model:ir.model.fields,field_description:l10n_br_contract.field_contract_contract__fiscal_operation_type
 msgid "Type"
 msgstr "Tipo"
 
@@ -1615,41 +1647,3 @@ msgstr "Valor do ICMS Próprio do Substituto cobrado em operação anterior"
 #: model:ir.model.fields,field_description:l10n_br_contract.field_contract_line__ipi_devol_value
 msgid "Valor do IPI devolvido"
 msgstr ""
-
-#~ msgid ""
-#~ "Actor who receives the goods. He is considered an "
-#~ "intermediary             between the issuer and the final recipient."
-#~ msgstr ""
-#~ "Ator que recebe a mercadoria. Ele é considerado um "
-#~ "intermediário             entre o emissor e o destinatário final."
-
-#~ msgid "(-) Amount Tax Withholding"
-#~ msgstr "(-) Valor Retido na Fonte"
-
-#~ msgid "Amount Tax Withholding"
-#~ msgstr "Total de Imposto Retido na Fonte"
-
-#~ msgid "Amount Tax not Included"
-#~ msgstr "Total de Impostos Não Incluídos no Preço"
-
-#~ msgid ""
-#~ "Contract manually invoiced: <a href=\"#\" data-oe-model=\"%s\" data-oe-"
-#~ "id=\"%s\">Invoice</a>"
-#~ msgstr ""
-#~ "Contrato faturado manualmente: <a href=\"#\" data-oe-model=\"%s\" data-oe-"
-#~ "id=\"%s\">Fatura</a>"
-
-#~ msgid "Default Fiscal Operation"
-#~ msgstr "Operação Fiscal Padrão"
-
-#~ msgid "Document Count"
-#~ msgstr "Contagem de Documentos Fiscais"
-
-#~ msgid "Documents"
-#~ msgstr "Documentos"
-
-#~ msgid "Fiscal Document Line"
-#~ msgstr "Linha de Documentos Fiscais"
-
-#~ msgid "Invoice Line"
-#~ msgstr "Linha da Fatura"
